@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TactHub — Planejamento Tático Esportivo</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Tacthub é a plataforma digital para técnicos e treinadores criarem, organizarem e visualizarem jogadas, formações e estratégias esportivas de forma prática e intuitiva.">
+  <meta name="keywords" content="tática esportiva, planejamento de jogadas, formações de futebol, quadro tático, software para treinadores">
+  <meta name="theme-color" content="#0D0F14">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tacthub.app">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TactHub — Planejamento Tático Esportivo">
+  <meta property="og:description" content="Crie, organize e visualize jogadas, formações e estratégias esportivas com a plataforma feita para técnicos e treinadores.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://tacthub.app">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TactHub — Planejamento Tático Esportivo">
+  <meta name="twitter:description" content="A plataforma digital para técnicos e treinadores planejarem jogadas e estratégias esportivas.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230D0F14'/%3E%3Ccircle cx='50' cy='50' r='28' fill='none' stroke='%2300C853' stroke-width='9'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%2300C853'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "TactHub",
+    "description": "Plataforma de planejamento tático esportivo",
+    "applicationCategory": "SportsApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BRL"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Tact<span>Hub</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Funcionalidades</a></li>
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+    </ul>
+    <a href="#cta" class="nav-cta">Começar grátis</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid">
+        <div>
+          <div class="hero-tag">Plataforma Tática Esportiva</div>
+          <h1>Tática<br>que <em>vence</em><br>jogos.</h1>
+          <p class="hero-desc">Crie, organize e visualize jogadas e estratégias com a plataforma digital feita para técnicos e treinadores que levam o jogo a sério.</p>
+
+          <div class="hero-actions">
+            <a href="#cta" class="btn-primary">
+              <svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"></path></svg>
+              Experimente grátis
+            </a>
+            <a href="#como" class="btn-secondary">
+              Ver como funciona
+              <svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">+30<span>%</span></div>
+              <div class="stat-label">Eficiência tática</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">100<span>+</span></div>
+              <div class="stat-label">Formações disponíveis</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">10<span>x</span></div>
+              <div class="stat-label">Mais rápido que papel</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-wrapper reveal">
+          <div class="field-label">Quadro tático ao vivo</div>
+          <svg id="campo" viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animação de quadro tático mostrando a formação 4-3-3 com uma jogada de ataque sendo desenhada">
+            <rect width="420" height="300" fill="#0A1F0F"></rect>
+            <rect x="10" y="10" width="400" height="280" rx="4" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></rect>
+            <line x1="210" y1="10" x2="210" y2="290" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></line>
+            <circle cx="210" cy="150" r="40" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></circle>
+            <circle cx="210" cy="150" r="2" fill="rgba(255,255,255,0.4)"></circle>
+            <rect x="10" y="85" width="70" height="130" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></rect>
+            <rect x="10" y="113" width="30" height="74" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></rect>
+            <rect x="340" y="85" width="70" height="130" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></rect>
+            <rect x="380" y="113" width="30" height="74" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"></rect>
+            <rect x="10" y="10" width="53" height="280" fill="rgba(255,255,255,0.015)" rx="2"></rect>
+            <rect x="116" y="10" width="53" height="280" fill="rgba(255,255,255,0.015)" rx="2"></rect>
+            <rect x="222" y="10" width="53" height="280" fill="rgba(255,255,255,0.015)" rx="2"></rect>
+            <rect x="328" y="10" width="53" height="280" fill="rgba(255,255,255,0.015)" rx="2"></rect>
+
+            <circle id="p0" cx="30" cy="150" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="30" y="154" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">GK</text>
+
+            <circle id="p1" cx="90" cy="70" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="90" y="74" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">RB</text>
+            <circle id="p2" cx="90" cy="120" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="90" y="124" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">CB</text>
+            <circle id="p3" cx="90" cy="180" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="90" y="184" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">CB</text>
+            <circle id="p4" cx="90" cy="230" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="90" y="234" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">LB</text>
+
+            <circle id="p5" cx="170" cy="100" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="170" y="104" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">RM</text>
+            <circle id="p6" cx="170" cy="150" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="170" y="154" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">CM</text>
+            <circle id="p7" cx="170" cy="200" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="170" y="204" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">LM</text>
+
+            <circle id="p8" cx="280" cy="80" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="280" y="84" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">RW</text>
+            <circle id="p9" cx="300" cy="150" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="300" y="154" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">ST</text>
+            <circle id="p10" cx="280" cy="220" r="10" fill="#00C853" opacity="0.9"></circle>
+            <text x="280" y="224" text-anchor="middle" font-size="8" font-family="Inter" font-weight="700" fill="#000">LW</text>
+
+            <path id="jogada1" d="M170,150 Q230,130 300,150" fill="none" stroke="#00C853" stroke-width="1.5" stroke-dasharray="120" stroke-dashoffset="120" opacity="0.8"></path>
+            <polygon id="seta1" points="0,-5 4,3 -4,3" fill="#00C853" opacity="0" transform="translate(300,150)"></polygon>
+            <path id="jogada2" d="M300,150 Q290,115 280,80" fill="none" stroke="#00C853" stroke-width="1.5" stroke-dasharray="80" stroke-dashoffset="80" opacity="0.8"></path>
+            <polygon id="seta2" points="0,-5 4,3 -4,3" fill="#00C853" opacity="0" transform="translate(280,80) rotate(-30)"></polygon>
+            <path id="jogada3" d="M280,80 Q340,100 370,150" fill="none" stroke="#FFD600" stroke-width="1.5" stroke-dasharray="110" stroke-dashoffset="110" opacity="0.8"></path>
+            <polygon id="seta3" points="0,-5 4,3 -4,3" fill="#FFD600" opacity="0" transform="translate(370,150) rotate(90)"></polygon>
+            <path id="jogada4" d="M300,150 Q340,150 380,150" fill="none" stroke="#FF6B35" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.7"></path>
+
+            <rect x="160" y="270" width="100" height="18" rx="4" fill="rgba(0,200,83,0.12)" stroke="rgba(0,200,83,0.3)" stroke-width="1"></rect>
+            <text x="210" y="282" text-anchor="middle" font-size="9" font-family="Inter" font-weight="600" fill="#00C853" letter-spacing="0.05em">FORMAÇÃO 4-3-3</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+      <div class="section-inner">
+        <div class="features-header reveal">
+          <div class="section-tag">Funcionalidades</div>
+          <h2>Tudo que um<br>técnico <em>precisa</em></h2>
+          <p class="section-sub">Ferramentas pensadas para o dia a dia do treinamento, da preparação ao debriefing.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">⚽</span>
+            <div class="feat-title">Quadro Tático</div>
+            <p class="feat-desc">Campo interativo para desenhar jogadas em tempo real. Posicione jogadores, trace rotas e comunique estratégias de forma visual e imediata.</p>
+            <div class="feat-badge">Disponível</div>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">📋</span>
+            <div class="feat-title">Formações</div>
+            <p class="feat-desc">Mais de 100 formações pré-configuradas para futebol, futsal e outras modalidades. Adapte e salve suas variações com um clique.</p>
+            <div class="feat-badge">Disponível</div>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">💾</span>
+            <div class="feat-title">Biblioteca de Jogadas</div>
+            <p class="feat-desc">Organize, nomeie e categorize todas as suas jogadas. Acesse o histórico tático de qualquer sessão de treino ou partida anterior.</p>
+            <div class="feat-badge">Disponível</div>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">📊</span>
+            <div class="feat-title">Análise de Desempenho</div>
+            <p class="feat-desc">Dados e métricas individuais e coletivos integrados às estratégias. Entenda o que funciona e ajuste o planejamento com inteligência.</p>
+            <div class="feat-badge coming">Em breve</div>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">🔗</span>
+            <div class="feat-title">Compartilhamento</div>
+            <p class="feat-desc">Envie estratégias para a comissão técnica ou jogadores com um link. Colaboração em tempo real com controle de permissões.</p>
+            <div class="feat-badge coming">Em breve</div>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feat-icon" aria-hidden="true">🏀</span>
+            <div class="feat-title">Multi-modalidades</div>
+            <p class="feat-desc">Suporte a futebol, futsal, basquete, handebol e mais. Cada modalidade com seu campo, terminologia e mecânicas específicas.</p>
+            <div class="feat-badge coming">Em breve</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section id="como">
+      <div class="section-inner">
+        <div class="reveal">
+          <div class="section-tag">Como funciona</div>
+          <h2>Do planejamento<br>à <em>vitória</em></h2>
+          <p class="section-sub">Quatro passos para transformar sua visão tática em estratégia executável.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <div>
+              <div class="step-title">Crie seu time</div>
+              <p class="step-desc">Cadastre os atletas, defina posições e configure o perfil da equipe. Em minutos, seu plantel está pronto para a prancheta tática.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">02</div>
+            <div>
+              <div class="step-title">Monte a formação</div>
+              <p class="step-desc">Escolha entre as formações disponíveis ou construa a sua. Arraste jogadores, ajuste linhas e veja a estrutura tomar forma no campo.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">03</div>
+            <div>
+              <div class="step-title">Desenhe as jogadas</div>
+              <p class="step-desc">Use o quadro interativo para criar rotas, movimentos e padrões de jogo. Adicione anotações e etiquetas para cada fase da jogada.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">04</div>
+            <div>
+              <div class="step-title">Apresente e execute</div>
+              <p class="step-desc">Mostre as estratégias para seus atletas na tela ou no projetor. Salve tudo na biblioteca e revise após cada jogo para evoluir continuamente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section id="modalidades">
+      <div class="section-inner">
+        <div class="reveal">
+          <div class="section-tag">Modalidades</div>
+          <h2>Um campo para<br>cada <em>esporte</em></h2>
+          <p class="section-sub" style="margin-bottom:40px;">Selecione a modalidade e veja o campo, formações e dados específicos de cada esporte.</p>
+        </div>
+
+        <div class="sport-selector reveal" id="sportSelector"></div>
+
+        <div class="sport-display sport-transition" id="sportDisplay">
+          <div class="sport-field-wrap">
+            <div class="sport-field-label" id="sportFieldLabel">Campo</div>
+            <svg id="sport-svg" viewBox="0 0 500 340" role="img" aria-label="Campo da modalidade selecionada"></svg>
+          </div>
+          <div class="sport-info" id="sportInfo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo">
+      <div class="section-inner">
+        <div class="reveal">
+          <div class="section-tag">Demo Interativa</div>
+          <h2>Experimente<br><em>agora mesmo</em></h2>
+          <p class="section-sub" style="margin-bottom:40px;">Clique nas abas abaixo e explore as ferramentas do TactHub sem precisar criar conta.</p>
+        </div>
+
+        <div class="demo-tabs reveal" role="tablist">
+          <button class="demo-tab active" type="button" role="tab" aria-selected="true" data-tab="formacoes"><span aria-hidden="true">⚽</span> Formações</button>
+          <button class="demo-tab" type="button" role="tab" aria-selected="false" data-tab="quadro"><span aria-hidden="true">✏️</span> Quadro Tático</button>
+          <button class="demo-tab" type="button" role="tab" aria-selected="false" data-tab="biblioteca"><span aria-hidden="true">📂</span> Biblioteca</button>
+        </div>
+
+        <!-- Formations Tab -->
+        <div class="demo-panel active" id="dp-formacoes">
+          <div class="formations-layout">
+            <div class="formation-list" id="formationList">
+              <!-- Buttons will be added by JS -->
+            </div>
+            <div class="formation-preview">
+              <div class="fp-header">
+                <div class="fp-name" id="fp-name">4-3-3</div>
+                <div class="fp-tag" id="fp-tag">Posse e pressão</div>
+              </div>
+              <svg id="formation-svg" viewBox="0 0 500 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visualização da formação tática 4-3-3 no campo">
+                <rect width="500" height="340" fill="#0A1F0F"></rect>
+                <rect x="12" y="12" width="476" height="316" rx="4" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"></rect>
+                <line x1="250" y1="12" x2="250" y2="328" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"></line>
+                <circle cx="250" cy="170" r="46" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"></circle>
+                <circle cx="250" cy="170" r="3" fill="rgba(255,255,255,0.3)"></circle>
+                <rect x="12" y="100" width="80" height="140" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"></rect>
+                <rect x="408" y="100" width="80" height="140" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"></rect>
+                <rect x="12" y="127" width="32" height="86" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"></rect>
+                <rect x="456" y="127" width="32" height="86" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"></rect>
+                <rect x="12" y="12" width="63" height="316" fill="rgba(255,255,255,0.012)"></rect>
+                <rect x="138" y="12" width="63" height="316" fill="rgba(255,255,255,0.012)"></rect>
+                <rect x="264" y="12" width="63" height="316" fill="rgba(255,255,255,0.012)"></rect>
+                <rect x="390" y="12" width="63" height="316" fill="rgba(255,255,255,0.012)"></rect>
+                <g id="fmPlayers"></g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tactical Board Tab -->
+        <div class="demo-panel" id="dp-quadro">
+          <div class="tactic-board-wrap">
+            <div class="tb-toolbar" role="toolbar" aria-label="Ferramentas do quadro tático">
+              <button class="tb-tool active" type="button" id="tool-draw" aria-pressed="true" data-tool="draw"><span aria-hidden="true">✏️</span> Desenhar</button>
+              <button class="tb-tool" type="button" id="tool-arrow" aria-pressed="false" data-tool="arrow"><span aria-hidden="true">➡️</span> Seta</button>
+              <button class="tb-tool" type="button" id="tool-player" aria-pressed="false" data-tool="player"><span aria-hidden="true">🟢</span> Jogador</button>
+              <button class="tb-tool" type="button" id="tool-erase" aria-pressed="false" data-tool="erase"><span aria-hidden="true">🗑️</span> Apagar</button>
+              <div class="tb-sep"></div>
+              <button class="tb-tool" type="button" id="tool-undo" aria-label="Desfazer" title="Desfazer (Ctrl+Z)"><span aria-hidden="true">↩️</span></button>
+              <button class="tb-tool" type="button" id="tool-redo" aria-label="Refazer" title="Refazer (Ctrl+Y)"><span aria-hidden="true">↪️</span></button>
+              <div class="tb-sep"></div>
+              <button class="tb-color active" type="button" style="background:#00C853" data-color="#00C853" aria-label="Cor verde" aria-pressed="true" id="col-green"></button>
+              <button class="tb-color" type="button" style="background:#FFD600" data-color="#FFD600" aria-label="Cor amarela" aria-pressed="false" id="col-yellow"></button>
+              <button class="tb-color" type="button" style="background:#FF6B35" data-color="#FF6B35" aria-label="Cor laranja" aria-pressed="false" id="col-orange"></button>
+              <button class="tb-color" type="button" style="background:#60A5FA" data-color="#60A5FA" aria-label="Cor azul" aria-pressed="false" id="col-blue"></button>
+              <div class="tb-sep"></div>
+              <button class="tb-tool" type="button" id="clearCanvas"><span aria-hidden="true">🗑</span> Limpar</button>
+              <div class="tb-sep"></div>
+              <button class="tb-tool" type="button" id="savePlay" aria-label="Salvar Jogada" title="Salvar jogada na biblioteca"><span aria-hidden="true">💾</span> Salvar</button>
+              <div class="tb-sep"></div>
+              <button class="tb-tool" type="button" id="export-png" aria-label="Exportar PNG" title="Exportar como imagem PNG"><span aria-hidden="true">📷</span> PNG</button>
+              <button class="tb-tool" type="button" id="export-json" aria-label="Exportar JSON" title="Exportar como JSON"><span aria-hidden="true">📋</span> JSON</button>
+              <button class="tb-tool" type="button" id="export-pdf" aria-label="Exportar PDF" title="Exportar como PDF"><span aria-hidden="true">📄</span> PDF</button>
+              <span class="tb-hint">Arraste no campo para desenhar</span>
+            </div>
+
+            <canvas id="tacticCanvas" width="900" height="420" role="img" aria-label="Área de desenho do quadro tático interativo"></canvas>
+          </div>
+        </div>
+
+        <!-- Library Tab -->
+        <div class="demo-panel" id="dp-biblioteca">
+          <div style="margin-bottom: 24px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+            <input type="search" id="searchPlays" placeholder="Buscar jogadas..." style="padding: 10px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: #0D0F14; color: #E8EAF0; min-width: 250px;">
+            <select id="filterCategory" style="padding: 10px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: #0D0F14; color: #E8EAF0;">
+              <option value="all">Todas as categorias</option>
+              <option value="ataque">Ataque</option>
+              <option value="defesa">Defesa</option>
+              <option value="bola-parada">Bola Parada</option>
+            </select>
+          </div>
+          <div class="library-layout" id="playLibrary"></div>
+          <div class="library-footer">
+            <div class="lib-count"><strong id="playCount">0</strong> jogadas salvas</div>
+            <button class="btn-primary" type="button" id="newPlayBtn" style="padding: 10px 20px; font-size: 13px; cursor: pointer;">+ Nova jogada</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap">
+      <div class="section-inner">
+        <div class="reveal">
+          <div class="section-tag">Roadmap</div>
+          <h2>O que vem<br><em>a seguir</em></h2>
+          <p class="section-sub">O TactHub está crescendo. Veja o que está planejado para os próximos meses.</p>
+        </div>
+        <div class="roadmap-list">
+          <div class="roadmap-item active reveal">
+            <div class="ri-phase">● Agora</div>
+            <div class="ri-title">Fundação</div>
+            <ul class="ri-items">
+              <li>Quadro tático interativo</li>
+              <li>Formações pré-configuradas</li>
+              <li>Biblioteca de jogadas</li>
+              <li>Multi-esporte</li>
+              <li>Exportação PDF</li>
+            </ul>
+          </div>
+          <div class="roadmap-item soon reveal">
+            <div class="ri-phase">◐ Q3 2025</div>
+            <div class="ri-title">Colaboração</div>
+            <ul class="ri-items">
+              <li>Compartilhamento de estratégias</li>
+              <li>Permissões por papel</li>
+              <li>Comentários em jogadas</li>
+              <li>Histórico de versões</li>
+              <li>App mobile</li>
+            </ul>
+          </div>
+          <div class="roadmap-item future reveal">
+            <div class="ri-phase">○ Q4 2025</div>
+            <div class="ri-title">Análise</div>
+            <ul class="ri-items">
+              <li>Métricas de desempenho</li>
+              <li>Mapa de calor de posições</li>
+              <li>Relatórios por atleta</li>
+              <li>Integração com vídeo</li>
+              <li>Dashboards da comissão</li>
+            </ul>
+          </div>
+          <div class="roadmap-item future reveal">
+            <div class="ri-phase">○ 2026</div>
+            <div class="ri-title">Inteligência</div>
+            <ul class="ri-items">
+              <li>Sugestões táticas com IA</li>
+              <li>Análise de adversários</li>
+              <li>Comunidade de treinadores</li>
+              <li>API pública</li>
+              <li>Integrações externas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta">
+      <div class="section-inner">
+        <h2>Pronto para elevar o nível?</h2>
+        <p class="section-sub">Crie sua conta agora mesmo e domine as estratégias do seu time.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary">Começar agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="logo">Tact<span>Hub</span></div>
+    <div class="footer-links">
+      <a href="#">Termos de Uso</a>
+      <a href="#">Privacidade</a>
+    </div>
+    <div class="footer-copy">© 2026 TactHub. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="treinoModal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 id="modalTitulo" class="modal-title"></h3>
+      <p id="modalDescricao" class="modal-desc"></p>
+
+      <div class="modal-meta">
+        <div class="modal-meta-row"><strong>Categoria:</strong> <span id="modalCategoria"></span></div>
+        <div class="modal-meta-row"><strong>Fase:</strong> <span id="modalFase"></span></div>
+        <div class="modal-meta-row"><strong>Data:</strong> <span id="modalData"></span></div>
+      </div>
+
+      <button type="button" class="modal-close-btn" id="closeModalBtn">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Main App Script -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* ==========================================================================
+   TACTHUB - ANIMAÇÕES
+   ========================================================================== */
+
+/* ANIMAÇÃO DE PULSO */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.4);
+  }
+}
+
+/* EFEITO DE REVELAR (AO ROLAR) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* RESPEITAR PREFERÊNCIA DE REDUÇÃO DE ANIMAÇÕES */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

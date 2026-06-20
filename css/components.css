@@ -1,0 +1,742 @@
+/* ==========================================================================
+   TACTHUB - COMPONENTES
+   ========================================================================== */
+
+/* BOTÕES */
+.btn-primary, .nav-cta {
+  background: var(--green);
+  color: #000;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition-base);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-cta {
+  padding: 10px 24px;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+.btn-primary {
+  padding: 16px 32px;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.nav-cta:hover,
+.btn-primary:hover {
+  background: #00E060;
+  transform: translateY(-2px);
+}
+.btn-primary:hover {
+  box-shadow: 0 8px 30px rgba(0, 200, 83, 0.35);
+}
+.nav-cta:active,
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.97);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  padding: 16px 32px;
+  border-radius: var(--radius-lg);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  transition: all var(--transition-base);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* TIPOGRAFIA */
+h1, h2, .logo, .stat-num, .feat-title, .step-title, .ri-title,
+.fp-name, .play-name, .sport-info-name {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+h1, h2 {
+  font-weight: 800;
+  color: var(--white);
+}
+h1 {
+  font-size: clamp(48px, 6vw, 80px);
+  line-height: 1;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: clamp(36px, 4vw, 54px);
+  line-height: 1.05;
+  margin-bottom: 16px;
+}
+h1 em, h2 em {
+  color: var(--green);
+  font-style: normal;
+}
+
+/* MENU HAMBÚRGUER */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.nav-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.nav-toggle.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.nav-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* CAMPO TÁTICO */
+.field-wrapper, .formation-preview, .tactic-board-wrap, .sport-field-wrap {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  padding: 20px;
+}
+.field-wrapper {
+  box-shadow: 0 24px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(0,200,83,0.08);
+}
+.field-label, .sport-field-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.field-label::after, .sport-field-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+svg, #campo, #formation-svg, #sport-svg, #tacticCanvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* FUNCIONALIDADES */
+#features {
+  background: var(--card);
+}
+.features-header {
+  margin-bottom: 64px;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.feature-card {
+  background: var(--bg);
+  padding: 40px 32px;
+  position: relative;
+  overflow: hidden;
+  transition: background var(--transition-slow);
+}
+.feature-card:hover {
+  background: #131620;
+}
+.feature-card:hover .feat-icon {
+  color: var(--green);
+}
+.feat-icon {
+  font-size: 32px;
+  margin-bottom: 20px;
+  transition: color var(--transition-slow);
+  color: #374151;
+  display: block;
+}
+.feat-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+.feat-desc {
+  font-size: 14px;
+  color: var(--muted);
+}
+.feat-badge {
+  margin-top: 16px;
+  background: rgba(0,200,83,0.08);
+  border: 1px solid rgba(0,200,83,0.2);
+  color: var(--green);
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+.feat-badge.coming {
+  color: #6B7280;
+  background: rgba(107,114,128,0.08);
+  border-color: rgba(107,114,128,0.2);
+}
+
+/* STEPS (COMO FUNCIONA) */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin-top: 48px;
+}
+.step {
+  display: flex;
+  gap: 16px;
+}
+.step-num {
+  font-size: 36px;
+  font-weight: 800;
+  color: rgba(0,200,83,0.2);
+  font-family: var(--font-display);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.step-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--white);
+}
+.step-desc {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* MODALIDADES */
+.sport-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.sport-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 18px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+.sport-btn:hover {
+  border-color: rgba(255,255,255,0.2);
+}
+.sport-btn.active {
+  border-color: var(--green);
+  background: rgba(0,200,83,0.1);
+  color: var(--green);
+}
+.sport-emoji {
+  font-size: 16px;
+}
+
+.sport-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.sport-transition {
+  transition: opacity 0.2s ease;
+}
+.sport-transition.fading {
+  opacity: 0;
+}
+
+.sport-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.sport-info-name {
+  font-size: 28px;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sport-info-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.sport-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.sport-stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+}
+.sport-stat-val {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--green);
+  text-transform: uppercase;
+}
+.sport-stat-label {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+
+.sport-info-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+.sport-formations-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sport-fm-chip {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 100px;
+}
+.sport-fm-chip.highlight {
+  border-color: var(--green);
+  color: var(--green);
+  background: rgba(0,200,83,0.08);
+}
+
+/* DEMO - ABAS */
+.demo-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+}
+.demo-tab {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: color var(--transition-base);
+}
+.demo-tab.active {
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+
+.demo-panel {
+  display: none;
+}
+.demo-panel.active {
+  display: block;
+}
+
+/* DEMO - FORMAÇÕES */
+.formations-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+}
+.formation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.formation-btn {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 12px;
+  text-align: left;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+.formation-btn.active,
+.formation-btn:hover {
+  border-color: var(--green);
+  background: rgba(0,200,83,0.04);
+}
+.formation-btn span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.fp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.fp-name {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.fp-tag {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* QUADRO TÁTICO */
+.tb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg);
+  padding: 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+.tb-tool {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 13px;
+}
+.tb-tool.active {
+  background: var(--green);
+  color: #000;
+  font-weight: 600;
+}
+.tb-sep {
+  width: 1px;
+  align-self: stretch;
+  background: var(--border);
+  margin: 0 4px;
+}
+.tb-color {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.15);
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.tb-color:hover {
+  transform: scale(1.1);
+}
+.tb-color.active {
+  border-color: var(--white);
+  transform: scale(1.12);
+}
+.tb-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin-left: auto;
+}
+#tacticCanvas {
+  border-radius: var(--radius-lg);
+  cursor: crosshair;
+  touch-action: none;
+  background: #0A1F0F;
+  min-height: 300px;
+}
+
+/* BIBLIOTECA */
+.library-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.play-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+.play-card:hover {
+  border-color: rgba(255,255,255,0.18);
+  transform: translateY(-2px);
+}
+.play-card.selected {
+  border-color: var(--green);
+  box-shadow: 0 0 0 1px var(--green);
+}
+.play-thumb {
+  width: 100%;
+  display: block;
+}
+.play-info {
+  padding: 14px 16px;
+}
+.play-name {
+  font-size: 16px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.play-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+.play-tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.tag-ataque {
+  background: rgba(0,200,83,0.1);
+  color: var(--green);
+  border: 1px solid rgba(0,200,83,0.25);
+}
+.tag-defesa {
+  background: rgba(96,165,250,0.1);
+  color: #60A5FA;
+  border: 1px solid rgba(96,165,250,0.25);
+}
+.tag-bola-parada {
+  background: rgba(252,211,77,0.1);
+  color: #FCD34D;
+  border: 1px solid rgba(252,211,77,0.25);
+}
+.play-card-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 6px;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+.play-card:hover .play-card-actions,
+.play-card:focus-within .play-card-actions {
+  opacity: 1;
+}
+.pca-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: rgba(13,15,20,0.85);
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pca-btn:hover {
+  background: var(--card-2);
+  border-color: rgba(255,255,255,0.2);
+}
+.library-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding-top: 24px;
+  gap: 16px;
+  border-top: 1px solid var(--border);
+}
+.lib-count {
+  font-size: 14px;
+  color: var(--muted);
+}
+.lib-count strong {
+  color: var(--white);
+  font-size: 16px;
+}
+
+/* ROADMAP */
+.roadmap-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.roadmap-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+.roadmap-item.active {
+  border-left: 3px solid var(--green);
+}
+.ri-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.ri-phase {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.ri-items {
+  margin-left: 1.25rem;
+}
+.ri-items li {
+  margin-bottom: 0.5rem;
+  font-size: 14px;
+  color: var(--text);
+}
+
+/* MODAL */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.modal-overlay.open {
+  display: flex;
+}
+.modal-box {
+  background: var(--card);
+  padding: 28px;
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 520px;
+  color: var(--text);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+}
+.modal-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--white);
+}
+.modal-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 12px;
+}
+.modal-meta {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+.modal-meta-row strong {
+  color: var(--text);
+  margin-right: 6px;
+}
+.modal-meta-row span {
+  color: var(--muted);
+}
+.modal-close-btn {
+  margin-top: 20px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 20px;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+.modal-close-btn:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* SKIP LINK (ACESSIBILIDADE) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 200;
+  background: var(--green);
+  color: #000;
+  padding: 12px 22px;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 0 0 8px 0;
+  text-decoration: none;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+/* FOCUS VISIBLE */
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+button:focus-visible,
+a:focus-visible {
+  border-radius: var(--radius-md);
+}

@@ -1,0 +1,99 @@
+{
+  "formations": [
+    {
+      "id": "433",
+      "name": "4-3-3",
+      "tag": "Posse e pressão",
+      "sport": "futebol",
+      "players": [
+        { "x": 36, "y": 170, "label": "GK" },
+        { "x": 110, "y": 80, "label": "RB" },
+        { "x": 110, "y": 133, "label": "CB" },
+        { "x": 110, "y": 207, "label": "CB" },
+        { "x": 110, "y": 260, "label": "LB" },
+        { "x": 210, "y": 100, "label": "RM" },
+        { "x": 210, "y": 170, "label": "CM" },
+        { "x": 210, "y": 240, "label": "LM" },
+        { "x": 330, "y": 80, "label": "RW" },
+        { "x": 355, "y": 170, "label": "ST" },
+        { "x": 330, "y": 260, "label": "LW" }
+      ]
+    },
+    {
+      "id": "442",
+      "name": "4-4-2",
+      "tag": "Equilíbrio clássico",
+      "sport": "futebol",
+      "players": [
+        { "x": 36, "y": 170, "label": "GK" },
+        { "x": 110, "y": 80, "label": "RB" },
+        { "x": 110, "y": 133, "label": "CB" },
+        { "x": 110, "y": 207, "label": "CB" },
+        { "x": 110, "y": 260, "label": "LB" },
+        { "x": 220, "y": 80, "label": "RM" },
+        { "x": 220, "y": 133, "label": "CM" },
+        { "x": 220, "y": 207, "label": "CM" },
+        { "x": 220, "y": 260, "label": "LM" },
+        { "x": 360, "y": 130, "label": "ST" },
+        { "x": 360, "y": 210, "label": "ST" }
+      ]
+    },
+    {
+      "id": "352",
+      "name": "3-5-2",
+      "tag": "Domínio do meio",
+      "sport": "futebol",
+      "players": [
+        { "x": 36, "y": 170, "label": "GK" },
+        { "x": 110, "y": 100, "label": "CB" },
+        { "x": 110, "y": 170, "label": "CB" },
+        { "x": 110, "y": 240, "label": "CB" },
+        { "x": 200, "y": 60, "label": "RWB" },
+        { "x": 210, "y": 120, "label": "CM" },
+        { "x": 210, "y": 170, "label": "DM" },
+        { "x": 210, "y": 220, "label": "CM" },
+        { "x": 200, "y": 280, "label": "LWB" },
+        { "x": 350, "y": 130, "label": "ST" },
+        { "x": 350, "y": 210, "label": "ST" }
+      ]
+    },
+    {
+      "id": "451",
+      "name": "4-5-1",
+      "tag": "Bloco defensivo",
+      "sport": "futebol",
+      "players": [
+        { "x": 36, "y": 170, "label": "GK" },
+        { "x": 100, "y": 80, "label": "RB" },
+        { "x": 100, "y": 133, "label": "CB" },
+        { "x": 100, "y": 207, "label": "CB" },
+        { "x": 100, "y": 260, "label": "LB" },
+        { "x": 210, "y": 60, "label": "RM" },
+        { "x": 210, "y": 115, "label": "CM" },
+        { "x": 210, "y": 170, "label": "DM" },
+        { "x": 210, "y": 225, "label": "CM" },
+        { "x": 210, "y": 280, "label": "LM" },
+        { "x": 370, "y": 170, "label": "ST" }
+      ]
+    },
+    {
+      "id": "532",
+      "name": "5-3-2",
+      "tag": "Contra-ataque",
+      "sport": "futebol",
+      "players": [
+        { "x": 36, "y": 170, "label": "GK" },
+        { "x": 100, "y": 60, "label": "RWB" },
+        { "x": 100, "y": 117, "label": "CB" },
+        { "x": 100, "y": 170, "label": "CB" },
+        { "x": 100, "y": 223, "label": "CB" },
+        { "x": 100, "y": 280, "label": "LWB" },
+        { "x": 220, "y": 110, "label": "CM" },
+        { "x": 220, "y": 170, "label": "DM" },
+        { "x": 220, "y": 230, "label": "CM" },
+        { "x": 355, "y": 130, "label": "ST" },
+        { "x": 355, "y": 210, "label": "ST" }
+      ]
+    }
+  ]
+}
