@@ -76,4 +76,37 @@
   .sport-stats-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  /* QUADRO TÁTICO RESPONSIVO */
+  .tb-toolbar {
+    gap: 6px;
+    padding: 6px;
+    font-size: 12px;
+  }
+  .tb-tool {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .tb-sep {
+    display: none; /* Remove separators on very small screens */
+  }
+  #tacticCanvas {
+    min-height: 220px;
+  }
+  .tb-hint {
+    display: none; /* Hide hint on tiny screens */
+  }
+}
+
+/* RESPONSIVIDADE DO QUADRO TÁTICO E TOUCH */
+@media (max-width: 900px) {
+  .tb-toolbar {
+    justify-content: center; /* Center the toolbar buttons for tablets */
+  }
+  .tb-hint {
+    flex: 1 1 100%;
+    order: 999;
+    text-align: center;
+    margin-top: 8px;
+  }
 }
